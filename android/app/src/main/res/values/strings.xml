@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Free-Friday</string>
+    <string name="accessibility_service_label">Free-Friday Automation</string>
+    <string name="accessibility_service_description">Allows Free-Friday to read non-password screen controls and perform taps, swipes, scrolling, and typing when you give it a task. Password fields are always hidden and never read.</string>
+</resources>
